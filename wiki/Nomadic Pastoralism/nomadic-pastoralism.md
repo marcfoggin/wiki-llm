@@ -3,7 +3,7 @@ title: "Nomadic Pastoralism"
 type: topic
 tags: [pastoralism, nomadic, livelihoods, indigenous-knowledge, mobility]
 sources: [ClusterDocsTablesV2]
-last_updated: 2026-05-22
+last_updated: 2026-12-10
 ---
 
 ## The Big Idea
@@ -51,3 +51,4 @@ In the context of climate change and increasing environmental pressures, pastora
 - [Globalisation and the sustainability of farmers, livestock-keepers, pastoralists and fragile habitats](https://doi.org/10.1080/14888386.2014.931247) — Examines how globalisation affects pastoral sustainability.
 - [Pastoralism: a critical asset for food security under global climate change](http://doi.org/10.2527/af.2013-0007) — Argues pastoralism is essential for food security in a changing climate.
 - [Pastoralism: making variability work](https://www.fao.org/3/cb5855en/cb5855en.pdf) — FAO paper on how pastoral systems are designed around environmental variability rather than against it.
+- [Pastoralism as Pathway Towards Sustainability](https://www.plateauperspectives.org/wp-content/uploads/Pastoralism.pdf) — Plateau Perspectives briefing connecting mobile livelihoods, rangeland biodiversity and carbon, commons governance, cultural values, and rights-based policy. [[Sources/plateau-perspectives-pastoralism-as-pathway|Full notes]]

@@ -1,7 +1,7 @@
 ---
 title: "Source Registry"
 type: registry
-last_updated: 2026-06-09
+last_updated: 2026-12-10
 ---
 
 # Source Registry
@@ -73,6 +73,7 @@ Tracks all external URLs that have been fetched and summarised into wiki pages. 
 | https://www.christianityexplored.org/ | done | curl+meta | 2026-05-22 | — | proclaiming-the-good-news | Course exploring Mark's Gospel; one-liner sufficient |
 | https://teeb.biodiversityfinance.net/ | failed | — | 2026-05-22 | — | environment-and-economics | 403 on WebFetch; TEEB initiative homepage |
 | https://ipbes.net/ilk | failed | — | 2026-05-22 | — | local-indigenous-knowledge | 403 on WebFetch; IPBES ILK programme page |
+| https://www.plateauperspectives.org/wp-content/uploads/Pastoralism.pdf | done | curl+pypdf | 2026-12-10 | plateau-perspectives-pastoralism-as-pathway | nomadic-pastoralism, the-need-for-mobility, managing-common-resources, culture-and-identity, providing-services-for-nomads, biodiversity-and-rangelands, protected-areas | 2026 briefing by J. Marc Foggin: distinguishes mobile pastoralism from industrial livestock, values mobility and pastoral commons, and links rangeland governance, biodiversity, climate, culture, rights, and justice |
 
 ---
 

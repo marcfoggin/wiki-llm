@@ -59,6 +59,7 @@
 - [[Sources/lausanne-what-is-just]] — What is fair and just? (Lausanne)
 - [[Sources/rangelands-atlas]] — Rangelands Atlas (FAO/IUCN/UNEP/WWF)
 - [[Sources/redeeming-all-things]] — Redeeming All Things: Integral Mission and Creation Care (Rachel Mander, 2022)
+- [[Sources/plateau-perspectives-pastoralism-as-pathway]] — Plateau Perspectives briefing on pastoralism, mobility, rangeland commons, biodiversity, justice, and climate resilience (J. Marc Foggin, 2026)
 
 ---
 

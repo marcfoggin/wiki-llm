@@ -3,7 +3,7 @@ title: "The Need for Mobility"
 type: subtopic
 tags: [mobility, pastoralism, migration, land-rights, policy]
 sources: [ClusterDocsTablesV2]
-last_updated: 2026-05-22
+last_updated: 2026-12-10
 ---
 
 ## Overview
@@ -35,3 +35,4 @@ Enabling pastoral mobility requires legal recognition of customary routes and ac
 - [Making way: developing national legal and policy frameworks for pastoral mobility](https://doi.org/10.4060/cb8461en) — FAO guidelines for governments on creating legal frameworks that support rather than constrain pastoral movement. [[Sources/fao-making-way-pastoral-mobility|Full notes]]
 - [Pastoralism in development (IIED MOOC)](https://www.iied.org/pastoralism-development-learning-journey-free-massive-open-online-course-mooc) — Free online course on pastoralism in development contexts, covering mobility, governance, and policy.
 - [Territories of Life: West and Central Asia & the Caucasus](https://report.territoriesoflife.org/national-and-regional-analysis/west-central-asia/) — Documents how modern borders (many created post-1991 after Soviet collapse) have fragmented pastoral territories, separating herders from seasonal pastures and migration corridors. Illustrates with specific border examples (Iran–Turkmenistan, Iran–Afghanistan, Afghanistan–Tajikistan–Uzbekistan tripoint). Shows impacts of Soviet sedentarisation (1928–1934) and Iranian nationalisation decrees (1963) on pastoral access. Includes case study of Shahsevan tribal confederacy losing winter grounds to development. [[Sources/territories-of-life-west-central-asia|Full notes]]
+- [Pastoralism as Pathway Towards Sustainability](https://www.plateauperspectives.org/wp-content/uploads/Pastoralism.pdf) — Defines mobility as both adaptive risk management and governance: pastoralists track rainfall, snowmelt, and forage while using recognised routes and seasonal territories. Warns that fencing, privatisation, policy restrictions, and exclusionary conservation can increase degradation and livelihood loss. [[Sources/plateau-perspectives-pastoralism-as-pathway|Full notes]]

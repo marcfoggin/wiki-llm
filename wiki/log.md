@@ -1,10 +1,33 @@
 ---
 title: "Operation Log"
 type: log
-last_updated: 2026-06-05
+last_updated: 2026-12-10
 ---
 
 # Operation Log
+
+---
+
+## 2026-12-10 — Ingest Plateau Perspectives Pastoralism briefing
+
+**Source:** Pastoralism as Pathway Towards Sustainability: Mobile Livestock Keeping, Climate Resilience, Biodiversity Conservation, and the Rights of Pastoralist Peoples in Global Rangelands and Mountains (J. Marc Foggin, Plateau Perspectives Development Issues Brief No. 5, August 2026)
+
+**URL:** https://www.plateauperspectives.org/wp-content/uploads/Pastoralism.pdf
+
+**Pages created (1):**
+- [[Sources/plateau-perspectives-pastoralism-as-pathway]] — Integrated source notes on mobile pastoralism, industrial versus pastoral livestock systems, rangeland biodiversity and carbon, commons governance, pastoral territories of life, rights and justice, and policy priorities
+
+**Pages updated (7):**
+- [[Nomadic Pastoralism/nomadic-pastoralism]] — Added briefing as a concise integration of mobility, livelihoods, biodiversity, governance, and justice
+- [[Nomadic Pastoralism/the-need-for-mobility]] — Added mobility as adaptive resource tracking and governance infrastructure
+- [[Nomadic Pastoralism/managing-common-resources]] — Added governed commons versus open access and Ostrom principles in mobile systems
+- [[Nomadic Pastoralism/culture-and-identity]] — Added biocultural, place-based, spiritual, and identity values
+- [[Nomadic Pastoralism/providing-services-for-nomads]] — Added mobile services and participation as decision-making authority
+- [[Creation Care/biodiversity-and-rangelands]] — Added context-sensitive grazing, carbon, biodiversity, and corridor analysis
+- [[Creation Care/protected-areas]] — Added critique of exclusionary conservation and rights-based conservation recommendations
+
+**Other:** index.md and source-registry.md updated
+
 
 Append-only record of all ingest and update operations.
 

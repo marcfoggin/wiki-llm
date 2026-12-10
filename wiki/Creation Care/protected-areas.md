@@ -3,7 +3,7 @@ title: "Protected Areas"
 type: subtopic
 tags: [protected-areas, governance, community-based, ICCAs, pastoralism]
 sources: [ClusterDocsTablesV2]
-last_updated: 2026-05-22
+last_updated: 2026-12-10
 ---
 
 ## Overview
@@ -37,3 +37,4 @@ This is especially relevant in pastoralist landscapes, where mobile livelihoods 
 
 - [Mobile pastoralism and protected areas: conflict, collaboration and connectivity](https://parksjournal.com/wp-content/uploads/2019/05/PARKS-25.1-Yilmaz-et-al-10.2305-IUCN.CH_.PARKS25-1EY.en_.pdf) — Examines how mobile pastoral systems interact with protected area networks, arguing for corridor-based approaches that accommodate seasonal movement while maintaining conservation objectives.
 - [Territories of Life: West and Central Asia & the Caucasus](https://report.territoriesoflife.org/national-and-regional-analysis/west-central-asia/) — Examines ICCA-protected area overlap across the region (e.g., Yagnob National Park in Tajikistan, Khan Tengiri in Kyrgyzstan, Iraq Marshlands). Documents how overlap creates both opportunities (protected area status leverage against destructive industries) and threats (restrictions on traditional access and use). Shows that co-management models improve conservation outcomes and respect community rights. Argues that communities should be recognised as rights-holders and partners, not just stakeholders. [[Sources/territories-of-life-west-central-asia|Full notes]]
+- [Pastoralism as Pathway Towards Sustainability](https://www.plateauperspectives.org/wp-content/uploads/Pastoralism.pdf) — Critiques exclusionary conservation and green grabbing, while recommending inclusive protected-area networks that recognise collective tenure, mobility corridors, FPIC, downward accountability, and pastoralists as rights-holders and co-custodians. [[Sources/plateau-perspectives-pastoralism-as-pathway|Full notes]]
