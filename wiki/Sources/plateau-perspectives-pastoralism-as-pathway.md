@@ -4,6 +4,7 @@ type: source
 tags: [pastoralism, rangelands, mobility, biodiversity, climate, justice, commons]
 date: 2026-08
 url: https://www.plateauperspectives.org/wp-content/uploads/Pastoralism.pdf
+raw_source: raw/Pastoralism-Foggin-2026.pdf
 authors: J. Marc Foggin
 last_updated: 2026-12-10
 ---
@@ -54,3 +55,9 @@ The policy section calls for preventing indiscriminate rangeland conversion, ref
 ## Contradictions
 
 - No direct contradiction; the briefing reinforces existing wiki claims by strengthening the distinction between pastoral commons and open access and by linking mobility, rights, conservation, and justice more explicitly.
+
+## Local PDF Ingest — 2026-12-10
+
+The 8-page local PDF is the August 2026 Development Issues Brief No. 5, `Pastoralism as Pathway Towards Sustainability: Mobile livestock keeping, climate resilience, biodiversity conservation, and the rights of pastoralist peoples in global rangelands and mountains`, by J. Marc Foggin of Plateau Perspectives. It adds a comparative emphasis between extensive mobile pastoralism and industrial livestock production, and gives particular weight to rangeland soil carbon, biodiversity hotspots, mountain pastoral systems, and the policy case for FPIC and community-led decision-making.
+
+The briefing's policy recommendations supplement the existing synthesis: prevent indiscriminate rangeland conversion; recognise mobility as essential governance infrastructure; support mobile services and local breeds; include pastoralists, women, youth, elders, and Indigenous peoples in decision-making; expand participatory protected-area networks; and dedicate climate and biodiversity finance to locally led projects.

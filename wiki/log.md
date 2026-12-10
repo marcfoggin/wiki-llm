@@ -28,6 +28,17 @@ last_updated: 2026-12-10
 
 **Other:** index.md and source-registry.md updated
 
+---
+
+## 2026-12-10 — Local PDF ingest: Plateau Perspectives Pastoralism briefing
+
+**Source:** `raw/Pastoralism-Foggin-2026.pdf` — 8-page August 2026 Development Issues Brief by J. Marc Foggin
+
+**Pages updated (1):**
+- [[Sources/plateau-perspectives-pastoralism-as-pathway]] — Added local-PDF provenance and recorded the PDF's emphasis on industrial versus mobile livestock systems, mountain pastoralism, FPIC, community-led governance, and rangeland policy priorities
+
+**Other:** Confirmed this PDF corresponds to the already-ingested Plateau Perspectives source; no duplicate source page or additional topic-page links were required.
+
 
 Append-only record of all ingest and update operations.
 
