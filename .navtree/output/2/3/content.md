@@ -3,7 +3,7 @@ title: "Biodiversity and Rangelands"
 type: subtopic
 tags: [biodiversity, rangelands, ecosystems, grasslands, pastoralism]
 sources: [ClusterDocsTablesV2]
-last_updated: 2026-05-22
+last_updated: 2026-12-10
 ---
 
 ## Overview
@@ -38,3 +38,4 @@ Mountain biodiversity is especially significant: mountains host disproportionate
 - [Sustainable Rangeland Management Toolkit](https://iucn.org/sites/default/files/2023-06/2_compressed.pdf) — IUCN guidance for building resilient pastoral rangeland systems.
 - [Pastoralism can mitigate biodiversity loss on global rangelands](https://doi.org/10.1093/biosci/biaf158) — Evidence that pastoral land use, when supported by appropriate governance, maintains biodiversity better than alternative land uses. [[Sources/pastoralism-mitigate-biodiversity-loss|Full notes]]
 - [Ten interesting facts about rangelands](https://www.ilri.org/news/ten-interesting-facts-about-rangelands) — ILRI synthesis of key facts about the global significance of rangelands. [[Sources/ten-facts-rangelands|Full notes]]
+- [Pastoralism as Pathway Towards Sustainability](https://www.plateauperspectives.org/wp-content/uploads/Pastoralism.pdf) — Connects rangeland carbon storage and biodiversity outcomes to grazing intensity, mobility, land tenure, and pastoral governance; argues that context-sensitive management can support vegetation cover, nutrient cycling, and habitat connectivity. [[Sources/plateau-perspectives-pastoralism-as-pathway|Full notes]]

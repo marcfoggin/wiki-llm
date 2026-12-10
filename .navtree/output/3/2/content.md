@@ -3,7 +3,7 @@ title: "Managing Common Resources"
 type: subtopic
 tags: [commons, governance, resources, ostrom, pastoralism]
 sources: [ClusterDocsTablesV2]
-last_updated: 2026-05-22
+last_updated: 2026-12-10
 ---
 
 ## Overview
@@ -46,3 +46,4 @@ When commons governance is undermined — by land privatisation, state takeover,
 - [Mobile pastoralism and protected areas: conflict, collaboration and connectivity](https://parksjournal.com/wp-content/uploads/2019/05/PARKS-25.1-Yilmaz-et-al-10.2305-IUCN.CH_.PARKS25-1EY.en_.pdf) — Examines how pastoral commons interact with formal protected area governance.
 - [The Commons: More than just resources](https://seas.umich.edu/news/commons-more-just-resources) — Argues that commons are social institutions, not merely resource pools — they sustain identity, relationships, and governance capacity.
 - [Territories of Life: West and Central Asia & the Caucasus](https://report.territoriesoflife.org/national-and-regional-analysis/west-central-asia/) — Documents traditional commons governance systems operating in the region, including al-hima reserves (Arabian Peninsula/Levant, with Islamic legal roots), qoroq systems (Central Asia), and sacred site territories; shows how these systems define boundaries, establish participatory decision-making, enable monitoring and graduated sanctions, provide conflict resolution, and maintain local autonomy. Highlights how modern borders and sedentarisation policies have disrupted these systems. [[Sources/territories-of-life-west-central-asia|Full notes]]
+- [Pastoralism as Pathway Towards Sustainability](https://www.plateauperspectives.org/wp-content/uploads/Pastoralism.pdf) — Distinguishes governed pastoral commons from open access and applies Ostrom's design principles to mobile ranges, seasonal camps, water points, and migration corridors. Links territorial recognition to community authority over mobile, relational rangeland governance. [[Sources/plateau-perspectives-pastoralism-as-pathway|Full notes]]
